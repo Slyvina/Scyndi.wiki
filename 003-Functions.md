@@ -30,6 +30,7 @@ Init
       Hello() // Outputs "Hello, Jeroen"
       Hello("Scyndi") // Outputs "Hello, Scyndi"
 End
+~~~
 
 ## Infinite arguments
 ~~~
