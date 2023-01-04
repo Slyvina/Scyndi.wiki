@@ -38,7 +38,7 @@ void MyFunction() {
     int b = 5;
     a++;
     b++;
-    printf("%d\t%d",a,b);
+    printf("%d\t%d\n",a,b);
 }
 
 int main(void) {
