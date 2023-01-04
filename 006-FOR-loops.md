@@ -9,7 +9,7 @@ Init
 
     TB[0] = "One"
     TB[1] = "Two"
-    TB[3] = "Thee"
+    TB[2] = "Thee"
 
     For i,v in ipairs(TB)
         print(i,v)
