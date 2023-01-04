@@ -23,6 +23,6 @@ Now "for" works most of all the same as in Lua, with a few differences you shoul
 - Scyndi also has "sPairs" which will sort all the keys (which pairs does not do) and "each" which is similar to "iPairs" but it doesn't return the indexes. Only the values.
 
 
-===
+---
 Technobabble:
 Lua already declared variables used in a for-instruction as local variables for the for-scope that follows. So Scyndi will do the same. Scyndi will give these variables a complex name (to prevent any conflicts) but other than that they are handled as 'plua' variables.
