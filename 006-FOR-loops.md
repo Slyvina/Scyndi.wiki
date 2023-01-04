@@ -2,7 +2,7 @@
 Script
 
 Init
-    Tabe TB
+    Table TB
     for i=1,10
         print(i)
     end
