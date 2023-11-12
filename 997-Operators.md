@@ -1,20 +1,20 @@
 Scyndi supports the next operators
 ~~~
-+  add
--  subtract
-*  multiply
-/  divide
-% modulo
-div divide integers
-= define variable
+ +  add
+ -  subtract
+ *  multiply
+ /  divide
+ % modulo
+ div divide integers
+ = define variable
 
 
-== equals to
-!= does not equal to
-> is greater than
-< is lower than
-&& and
-|| or
+ == equals to
+ != does not equal to
+ > is greater than
+ < is lower than
+ && and
+ || or
 ~~~
 
 
