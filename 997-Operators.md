@@ -1,5 +1,5 @@
 Scyndi supports the next operators
-
+~~~
 +  add
 -  subtract
 *  multiply
@@ -15,7 +15,7 @@ div divide integers
 < is lower than
 && and
 || or
-
+~~~
 
 
 Scyndi does also support:
